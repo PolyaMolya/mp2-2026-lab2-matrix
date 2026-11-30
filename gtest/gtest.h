@@ -52,6 +52,9 @@
 
 #ifndef GTEST_INCLUDE_GTEST_GTEST_H_
 #define GTEST_INCLUDE_GTEST_GTEST_H_
+#ifndef GTEST_HAS_TR1_TUPLE
+# define GTEST_HAS_TR1_TUPLE 0
+#endif
 
 #include <limits>
 #include <ostream>
